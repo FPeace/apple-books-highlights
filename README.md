@@ -34,7 +34,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/apple-books-highlights.git
+git clone git@github.com:FPeace/apple-books-highlights.git
 cd apple-books-highlights
 
 python3 -m venv .venv
