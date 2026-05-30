@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+
+# Local runtime / logs
+nohup.out
+*.log
+
+# User config & secrets (keep in ~/.apple-books-highlights/)
+config.json
+token_cache.json
+sync_state.json
+
+# Apple Books databases (never copy from ~/Library)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

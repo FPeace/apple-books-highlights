@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>apple-books-highlights</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <header class="sidebar-header">
+        <h1>读书笔记</h1>
+        <p class="subtitle">apple-books-highlights</p>
+      </header>
+
+      <div class="stats" id="stats">
+        <div class="stat"><span class="stat-value" id="stat-books">—</span><span class="stat-label">本书</span></div>
+        <div class="stat"><span class="stat-value" id="stat-highlights">—</span><span class="stat-label">高亮</span></div>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="book-search" placeholder="搜索书名或作者…" autocomplete="off">
+      </div>
+
+      <nav class="book-list" id="book-list"></nav>
+    </aside>
+
+    <main class="main">
+      <header class="toolbar">
+        <div class="toolbar-left">
+          <h2 id="panel-title">全部高亮</h2>
+          <span class="panel-meta" id="panel-meta"></span>
+        </div>
+        <div class="toolbar-right">
+          <input type="search" id="highlight-search" placeholder="搜索高亮内容…" autocomplete="off">
+          <button class="btn btn-secondary" id="btn-copy-all" title="复制当前列表全部高亮">复制全部</button>
+          <button class="btn btn-secondary" id="btn-refresh" title="刷新">刷新</button>
+          <button class="btn btn-primary" id="btn-export" title="导出 Markdown">导出</button>
+        </div>
+      </header>
+
+      <section class="content-panel">
+        <div class="highlights" id="highlights"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <p>没有找到高亮</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

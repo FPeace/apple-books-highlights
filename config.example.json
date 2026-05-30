@@ -1,0 +1,6 @@
+{
+  "section_name": "读书笔记",
+  "client_id": "YOUR_AZURE_APP_CLIENT_ID",
+  "authority": "https://login.microsoftonline.com/common",
+  "scopes": ["Notes.Create", "Notes.ReadWrite", "User.Read"]
+}
